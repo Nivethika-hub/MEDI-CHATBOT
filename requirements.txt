@@ -1,0 +1,28 @@
+# Core
+pandas==2.2.2
+numpy==1.26.4
+python-dotenv==1.0.1
+streamlit==1.38.0
+requests==2.32.3
+
+# LangChain ecosystem
+langchain==0.2.16
+langchain-community==0.2.12
+langchain-core==0.2.37
+langchain-openai==0.1.22
+langchain-groq==0.1.4
+langgraph==0.6.7
+
+# Vector databases
+chromadb==0.5.5
+faiss-cpu==1.8.0.post1
+
+# Embeddings
+sentence-transformers==3.1.0
+tiktoken==0.7.0
+torch==2.4.1
+huggingface-hub==0.24.6
+
+# PDF / File handling
+pypdf==4.3.1
+PyMuPDF==1.24.9
